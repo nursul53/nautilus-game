@@ -503,6 +503,8 @@ this.cameras.main.startFollow(
     this.joystick.container.setScrollFactor(0);
     this.joystick.container.setDepth(1000);
 
+    this.joystick.base.setInteractive();
+    
     this.joystick.base.setInteractive(
         new Phaser.Geom.Circle(0, 0, 70),
         Phaser.Geom.Circle.Contains
@@ -513,6 +515,7 @@ this.cameras.main.startFollow(
 
         this.joystick.active = true;
         this.joystick.pointerId = pointer.id;
+        this.joystick.knob.setFillStyle(0x00ff00, 1);
 
         this.updateJoystick(pointer);
     });
